@@ -56,5 +56,11 @@ Calculate CCT using dichotomy.
 ### Subclasses
 
 * executor_PSASP_lf
-  executor_PSASP_lf()
+     executor_PSASP_lf(path_exe, path_env)
+* executor_PSASP_st
+     executor_PSASP_st(path_exe, path_env)
+* executor_PSASP_sstlin
+     executor_PSASP_sstlin(path_exe, path_env)
+* executor_PSASP_ssteig
+     executor_PSASP_ssteig(path_exe, path_env)
 
