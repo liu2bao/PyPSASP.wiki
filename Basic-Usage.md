@@ -1,8 +1,8 @@
-# Classes
+# Classes (in PyPSASP.PSASPClasses)
 
-## PSASP (in PyPSASP.PSASPClasses)
+## PSASP
 
-### PSASP
+### init
     PSASP(path_temp,path_resources)
 
 * path_temp: "Temp" folder of PSASP, where you should arrange your input files for calculation (LF.L* if LF; LF.L*, LF.LP*, ST.S*, DATALIB.DAT if ST).
@@ -36,4 +36,25 @@ Calculate CCT using dichotomy.
 * func_judge_stable: function to judge stable, should be formulated as func_judge_stable(P), where P is a PSASP class.
 * Tstep_max: tentative step in the early calculation period. 
 * label: label to show.
+
+## Executors
+
+### init
+    executor_PSASP(path_exe, path_env=None, path_flagfile=None, patterns_del=None, hide_window=None)
+* path_exe: path of .exe to execute. If not exists, will automatically find in path_env.
+* path_env: environment to cd before executing .exe. If set to None, this procedure will be ignored.
+* path_flagfile: flagfile to judge whether the execution of .exe is over and should be killed. If this parameter is set to None, the program will not kill the .exe and wait for its self-kill.
+* patterns_del: files matched with patterns_del will be deleted before executing .exe. These should be regular expressions.
+* hide_window: window name to hide after executing .exe. This parameter is invalid by so far.
+
+### execute_exe
+    execute_exe()
+* Enter into the environment (if path_env is not None).
+* Execute the .exe file.
+* Kill the .exe file (if path_flagfile is not None and the file is updated).
+
+### Subclasses
+
+* executor_PSASP_lf
+  executor_PSASP_lf()
 
