@@ -19,8 +19,8 @@ Small signal stability linearity based on data with in folder path_temp.
 ### calculate_SST_EIG()
 Calculate eigenvalues and eigen vectors of small signal stability based on data with in folder path_temp.
 
-###  calculate_CCT(path_save_left, path_save_right,
-                    func_change_t=func_change_t_regular,
+###  calculate_CCT,
+      calculate_CCT(path_save_left, path_save_right,func_change_t=func_change_t_regular,
                     func_judge_stable=func_judge_stable_regular,
                     Tstep_max=0.2, label=None)
 Calculate CCT using dichotomy.
