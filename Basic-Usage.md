@@ -9,25 +9,26 @@
 * path_resources: folder where you should put exe and dll resources (Wmlfmsg.exe, wmudrt.exe, WMLFRTMsg.dll, UDCore.dll, fastdb.dll, lforDLL.DLL by far).
 
 ### calculate_LF
-Takes no parameter.
+    calculate_LF()
 Calculate load flow based on data with in folder path_temp.
 
 ### calculate_ST
-Takes no parameter.
+    calculate_ST()
 Calculate transient stability based on data with in folder path_temp.
 
 ### calculate_SST_LIN
-Takes no parameter.
+    calculate_SST_LIN()
 Small signal stability linearity based on data with in folder path_temp.
 
 ### calculate_SST_EIG
-Takes no parameter.
+    calculate_SST_EIG()
 Calculate eigenvalues and eigen vectors of small signal stability based on data with in folder path_temp.
 
 ###  calculate_CCT
-calculate_CCT(path_save_left, path_save_right,func_change_t=func_change_t_regular,
-              func_judge_stable=func_judge_stable_regular,
-              Tstep_max=0.2, label=None)
+    calculate_CCT(path_save_left, path_save_right,func_change_t=func_change_t_regular,
+                  func_judge_stable=func_judge_stable_regular,
+                  Tstep_max=0.2, label=None)
+
 Calculate CCT using dichotomy.
 
 * path_save_{left,right}: folder to save outputs of {left,right} point(s).
